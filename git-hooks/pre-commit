@@ -1,0 +1,20 @@
+#!/bin/bash
+# Spärr mot stora filer. Stoppar en commit där en tillagd eller ändrad fil är
+# större än 2 MB. Installeras per repo med
+#   git config core.hooksPath ~/Dev/<du>/home/git-hooks
+GRANS=2000000
+stora=()
+while IFS= read -r -d '' f; do
+  [ -f "$f" ] || continue
+  storlek=$(git cat-file -s ":$f")
+  if [ "$storlek" -gt "$GRANS" ]; then
+    stora+=("$(printf '%5.1f MB  %s' "$(echo "$storlek/1000000" | bc -l)" "$f")")
+  fi
+done < <(git diff --cached --name-only --diff-filter=AM -z)
+if [ ${#stora[@]} -gt 0 ]; then
+  echo "Stoppad: filer över 2 MB:" >&2
+  printf '  %s\n' "${stora[@]}" >&2
+  echo "Krymp bilder med verktyg/krymp.sh <fil> i home-repot och lägg till dem igen." >&2
+  echo "En fil som inte går att krympa kan committas med --no-verify." >&2
+  exit 1
+fi
