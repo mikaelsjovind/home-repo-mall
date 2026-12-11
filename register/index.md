@@ -15,7 +15,7 @@ Fälten, alla utom `typ`, `status` och `mal` frivilliga:
 |---|---|
 | `typ` | kund, jobb, privat eller avsnitt |
 | `status` | aktiv eller avvecklad |
-| `mal` | vart innehållet går: ett av ämnets repon, din kunskapsbas eller ett avsnitt i en briefing (`morgonbriefen: avsnittet <Namn>`) |
+| `mal` | målet, skrivet utan å: dit det som rör ämnet skrivs. Ett av ämnets repon med namnet under `repon`, din kunskapsbas eller ett avsnitt i en briefing (`morgonbriefen: avsnittet <Namn>`). Kunskapsbasen är repot där ditt eget hamnar, som en wiki. Har du ingen än, skriv home-repots namn |
 | `mejl_domaner`, `mejl_avsandare` | hur mejlen känns igen |
 | `slack_kanaler` | bevakade Slack-kanaler, som `"<id> <namn>"` |
 | `kalendrar` | kalendrar som hör till ämnet |

@@ -1,6 +1,9 @@
 ---
 typ: jobb
 status: aktiv
+# mal är målet: dit det som rör ämnet skrivs, när Claude eller en rutin hittar något i ett
+# mejl, ett möte eller en tråd. Byt <min kunskapsbas> mot repot där ditt eget hamnar, som en
+# wiki. Har du ingen än, skriv home-repots namn så länge.
 mal: <min kunskapsbas>
 mejl_domaner: [<arbetsgivaren.se>]
 repon:

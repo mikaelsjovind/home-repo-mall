@@ -1,6 +1,8 @@
 ---
 typ: kund
 status: aktiv
+# mal är målet: dit det som rör kunden skrivs. Här är det kundens context-repo, med samma
+# namn som under repon nedan.
 mal: exempel-kund-context
 mejl_domaner: [exempelkund.se]
 slack_kanaler: ["C0000000000 ext-exempelkund"]

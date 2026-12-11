@@ -8,7 +8,7 @@ Mallen bygger på Mikael Sjövinds home repo och har samma struktur, men utan in
 
 1. **Klona och byt namn.** Klona mallen till `~/Dev/<du>/home` eller var du vill ha den, och koppla den till ett eget privat repo.
 2. **Fyll i `CLAUDE.md`.** Skriv vem du är, hur Claude ska arbeta med dig och var dina saker hör hemma. Allt inom `<...>` är platshållare.
-3. **För in dina repon i registret.** Kopiera `register/amnen/exempel-kund.md` för varje kund och `exempel-eget.md` för dina egna repon. Kör sedan kontrollen:
+3. **För in dina repon i registret.** Kopiera `register/amnen/exempel-kund.md` för varje kund, och fyll i `eget.md` med dina egna repon och `jobbet.md` med arbetsgivarens interna. Fältet `mal` är målet, dit det som rör ämnet skrivs: för en kund är det kundens context-repo, och för ditt eget är det din kunskapsbas, som en wiki från [llm-wiki-mall](https://github.com/mikaelsjovind/llm-wiki-mall). Har du ingen kunskapsbas än, skriv home-repots namn så länge. Kör sedan kontrollen:
 
    ```bash
    python3 -I register/kontroll.py --repon
